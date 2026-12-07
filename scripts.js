@@ -32,7 +32,7 @@ form.onsubmit = (event) => {
     event.preventDefault()
 
     // Cria um objeto com os detalhes na nova despesa.
-    const newExpensive = {
+    const newExpense = {
         id: new Date().getTime(),
         expense: expense.value,
         category_id: category.value,
@@ -41,5 +41,15 @@ form.onsubmit = (event) => {
         created_at: new Date(""),
     }
 
+    // chama a função que ira adicionar o item na lista
+    expenseAdd(newExpense)
+}
 
+function expenseAdd(newExpense) {
+    try {
+        throw new Error("Erro de teste")
+    } catch (error) {
+        alert("Não foi possível atualizar a lista de despesas.")
+        console.log(error)
+    }
 }
